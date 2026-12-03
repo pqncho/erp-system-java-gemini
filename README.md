@@ -119,10 +119,4 @@ The project emphasizes:
 
 
 
-## 📌 Disclaimer
-
-This project was originally developed as part of an academic assignment at ORT University Uruguay and is published here for educational and portfolio purposes.
-
----
-
 ### 🚀 Building software, solving problems, and continuously learning.
